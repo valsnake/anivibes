@@ -10,13 +10,14 @@ const status = document.querySelector('#detail-selection-status');
 const shown = new Set(anime ? [anime.id] : []);
 
 function formatRuntime(anime) {
-  if (!anime.runtimeMinutes) return 'Длительность уточняется';
-  const hours = Math.floor(anime.runtimeMinutes / 60);
-  const minutes = anime.runtimeMinutes % 60;
+  const runtime = runtimeSummary(anime);
+  if (!runtime.minutes) return 'Длительность уточняется';
+  const hours = Math.floor(runtime.minutes / 60);
+  const minutes = runtime.minutes % 60;
   const duration = hours > 0
     ? hours + ' ч' + (minutes > 0 ? ' ' + minutes + ' мин' : '')
     : minutes + ' мин';
-  return (anime.runtimePartial ? 'Не менее ' : '≈ ') + duration;
+  return (runtime.partial ? 'Не менее ' : '≈ ') + duration;
 }
 
 function formatPartsCount(count) {
@@ -49,6 +50,8 @@ function renderAnimeDetails() {
   document.querySelector('#back-label').textContent = fromCatalog ? 'К каталогу' : 'К подбору';
   document.querySelector('#anime-details').hidden = !anime;
   document.querySelector('#anime-not-found').hidden = Boolean(anime);
+  document.querySelector('#parts-section').hidden = !anime;
+  document.querySelector('#anime-sources-section').hidden = !anime;
   if (!anime) {
     document.title = 'Аниме не найдено — ANIVIBES';
     return;
@@ -59,7 +62,7 @@ function renderAnimeDetails() {
   poster.alt = 'Обложка аниме «' + anime.title + '»';
   document.querySelector('#anime-title').textContent = anime.title;
   document.querySelector('#anime-meta').textContent = anime.type + ' · ' + anime.year
-    + (anime.partsCount > 1 ? ' · ' + formatPartsCount(anime.partsCount) : '');
+    + (anime.parts.length > 1 ? ' · ' + formatPartsCount(anime.parts.length) : '');
   const tags = document.querySelector('#anime-genre');
   tags.replaceChildren();
   for (const key of ['genre', 'mood']) {
@@ -83,6 +86,7 @@ function renderAnimeDetails() {
   document.title = anime.title + ' — ANIVIBES';
   document.querySelector('meta[name="description"]').content = anime.description;
   updateDetailButtons();
+  renderParts(anime);
 }
 
 document.querySelector('#detail-another').addEventListener('click', () => {

@@ -13,6 +13,7 @@
   <script src="js/anime-data.js" defer></script>
   <script src="js/filters.js" defer></script>
   <script src="js/navigation.js" defer></script>
+  <script src="js/storage.js" defer></script>
   <script src="js/script.js" defer></script>
   <script src="js/anime.js" defer></script>
 </head>
@@ -39,8 +40,30 @@
       <div class="anime-details__copy">
         <h1 id="anime-title"></h1>
         <p id="anime-meta" class="anime-meta"></p>
-        <p id="anime-genre" class="anime-genre"></p>
-        <p id="anime-description" class="anime-description"></p>
+        <ul id="anime-genre" class="tags" aria-label="Жанры и настроение"></ul>
+        <section class="synopsis" aria-labelledby="synopsis-title">
+          <h2 id="synopsis-title" class="visually-hidden">О чём история</h2>
+          <p id="anime-description" class="anime-description"></p>
+          <p id="anime-themes" class="anime-themes"></p>
+        </section>
+        <section id="why-section" class="why-section" aria-labelledby="why-title" hidden>
+          <h2 id="why-title">Почему подходит</h2>
+          <p class="why-section__text"><img src="assets/icons/check.svg" alt="" width="18" height="18"><span id="why-text"></span></p>
+        </section>
+        <dl class="detail-facts glass">
+          <div><dt>Общее время просмотра</dt><dd id="anime-runtime"></dd></div>
+          <div><dt>Производство</dt><dd id="anime-production"></dd></div>
+        </dl>
+        <div class="detail-actions">
+          <button id="detail-another" class="button button--primary" type="button">
+            <img src="assets/icons/shuffle.svg" alt="" width="23" height="23">Другой вариант
+          </button>
+          <div id="anime-library" class="detail-library" role="group" aria-label="Мои списки">
+            <button id="detail-save-anime" class="detail-library__button" type="button" aria-pressed="false">Отложить</button>
+            <button id="detail-watch-anime" class="detail-library__button" type="button" aria-pressed="false">Просмотрено</button>
+          </div>
+        </div>
+        <p id="detail-selection-status" class="detail-selection-status" role="status" aria-live="polite"></p>
       </div>
     </section>
 

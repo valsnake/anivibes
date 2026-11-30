@@ -41,7 +41,10 @@ const animeList = [
         "Сейчас выходит",
         "Есть анонсы"
       ]
-    }
+    },
+    "runtimeMinutes": 1330,
+    "runtimePartial": true,
+    "partsCount": 9
   },
   {
     "id": "anime-my-little-monster",
@@ -82,7 +85,10 @@ const animeList = [
       "partState": [
         "Есть вышедшие выпуски"
       ]
-    }
+    },
+    "runtimeMinutes": 339,
+    "runtimePartial": false,
+    "partsCount": 2
   },
   {
     "id": "anime-magic-and-muscles",
@@ -127,6 +133,9 @@ const animeList = [
         "Есть вышедшие выпуски",
         "Есть анонсы"
       ]
-    }
+    },
+    "runtimeMinutes": 602,
+    "runtimePartial": false,
+    "partsCount": 6
   }
 ];

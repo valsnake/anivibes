@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="css/anime.css">
   <link rel="stylesheet" href="css/footer.css">
   <script src="js/anime-data.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/navigation.js" defer></script>
   <script src="js/script.js" defer></script>
   <script src="js/anime.js" defer></script>
 </head>
@@ -31,7 +33,7 @@
   </header>
 
   <main id="main-content" class="container inner-page">
-    <a class="back-link" href="catalog.html">← К каталогу</a>
+    <a id="back-link" class="back-link" href="catalog.html"><img src="assets/icons/arrow-left.svg" alt="" width="18" height="18"><span id="back-label">К каталогу</span></a>
     <section id="anime-details" class="anime-details glass" aria-labelledby="anime-title" hidden>
       <img id="anime-poster" class="anime-poster" alt="" width="300" height="400">
       <div class="anime-details__copy">

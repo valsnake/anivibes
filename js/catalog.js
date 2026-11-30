@@ -1,4 +1,4 @@
-function createCatalogCard(anime) {
+function createCatalogCard(anime, filters) {
   const card = document.createElement('article');
   card.className = 'catalog-card glass';
 
@@ -23,7 +23,7 @@ function createCatalogCard(anime) {
 
   const detailsLink = document.createElement('a');
   detailsLink.className = 'catalog-card__details button button--outline';
-  detailsLink.href = 'anime.html?id=' + encodeURIComponent(anime.id);
+  detailsLink.href = createPageUrl('anime.html', filters, { id: anime.id, from: 'catalog' });
   detailsLink.textContent = 'Подробнее';
   detailsLink.setAttribute('aria-label', 'Подробнее об аниме «' + anime.title + '»');
 
@@ -38,12 +38,12 @@ function createCatalogCard(anime) {
   return card;
 }
 
-function renderCatalog(list) {
+function renderCatalog(list, filters) {
   const grid = document.querySelector('#catalog-grid');
   grid.replaceChildren();
 
   for (const anime of list) {
-    grid.append(createCatalogCard(anime));
+    grid.append(createCatalogCard(anime, filters));
   }
 
   document.querySelector('#catalog-count').textContent = 'Найдено: ' + list.length + ' из ' + animeList.length;
@@ -58,14 +58,17 @@ if (catalogFilters) {
     animeList,
     catalogFilters.querySelector('.selection-tools')
   );
+  restoreFilterValues(catalogFilters, readFiltersFromUrl());
 
   function readCatalogFilters() {
     return getFilterValues(catalogFilters);
   }
 
   function updateCatalog() {
-    const matches = filterAnime(animeList, readCatalogFilters());
-    renderCatalog(matches);
+    const filters = readCatalogFilters();
+    const matches = filterAnime(animeList, filters);
+    renderCatalog(matches, filters);
+    history.replaceState(null, '', createPageUrl('catalog.html', filters));
   }
 
   catalogFilters.addEventListener('change', updateCatalog);

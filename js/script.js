@@ -4,11 +4,12 @@ function getRandomAnime(list, shownIds) {
   return choices[Math.floor(Math.random() * choices.length)];
 }
 
-function renderAnime(anime) {
+function renderAnime(anime, filters) {
   const card = document.querySelector('#featured-anime');
   const empty = document.querySelector('#selection-empty');
   card.hidden = anime === null;
   empty.hidden = anime !== null;
+  history.replaceState(null, '', createPageUrl('index.html', filters, { id: anime ? anime.id : '' }));
   if (anime === null) return;
 
   const poster = document.querySelector('#featured-poster');
@@ -17,13 +18,16 @@ function renderAnime(anime) {
   document.querySelector('#featured-title').textContent = anime.title;
   document.querySelector('#anime-description').textContent = anime.description;
   document.querySelector('#featured-meta').textContent = anime.type + ' · ' + anime.year + ' · ' + anime.genre;
-  document.querySelector('#anime-details-link').href = 'anime.html?id=' + encodeURIComponent(anime.id);
+  document.querySelector('#anime-details-link').href = createPageUrl('anime.html', filters, { id: anime.id, from: 'selection' });
 }
 
 const selectionForm = document.querySelector('#selection-form');
 
 if (selectionForm) {
-  let currentAnime = animeList.find((anime) => !lists.watched.includes(anime.id)) || null;
+  const initialFilters = readFiltersFromUrl();
+  const initialId = new URLSearchParams(window.location.search).get('id');
+  const initialMatches = filterAnime(animeList.filter((anime) => !lists.watched.includes(anime.id)), initialFilters);
+  let currentAnime = initialMatches.find((anime) => anime.id === initialId) || initialMatches[0] || null;
   const status = document.querySelector('#selection-status');
   const count = document.querySelector('#match-count');
   const saveButton = document.querySelector('#save-anime');
@@ -82,6 +86,7 @@ function renderLibrary() {
   }
 
   createFilterFields(selectionForm, animeList, document.querySelector('#random-button'));
+  restoreFilterValues(selectionForm, initialFilters);
   let appliedFilters = readFilters();
 
   function readFilters() {
@@ -110,7 +115,7 @@ function renderLibrary() {
     if (matches.length === 0) {
       currentAnime = null;
       restartButton.hidden = true;
-      renderAnime(currentAnime);
+      renderAnime(currentAnime, appliedFilters);
       updateCardButtons();
       status.textContent = 'По выбранным условиям ничего не найдено.';
       return;
@@ -127,7 +132,7 @@ function renderLibrary() {
     currentAnime = nextAnime;
     shown.add(currentAnime.id);
     restartButton.hidden = true;
-    renderAnime(currentAnime);
+    renderAnime(currentAnime, appliedFilters);
     updateCardButtons();
     status.textContent = matches.length === 1
       ? 'По этим условиям найден один вариант.'
@@ -149,7 +154,7 @@ function renderLibrary() {
       : (currentIndex + direction + matches.length) % matches.length;
     currentAnime = matches[nextIndex];
     shown.add(currentAnime.id);
-    renderAnime(currentAnime);
+    renderAnime(currentAnime, appliedFilters);
     updateCardButtons();
     status.textContent = 'Подобрано: ' + currentAnime.title;
   }
@@ -190,7 +195,7 @@ function renderLibrary() {
 
   selectionForm.querySelector('.text-button').addEventListener('click', resetFilters);
   document.querySelector('#reset-empty').addEventListener('click', resetFilters);
-  renderAnime(currentAnime);
+  renderAnime(currentAnime, appliedFilters);
   renderLibrary();
 }
 

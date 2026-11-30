@@ -1,6 +1,13 @@
 const params = new URLSearchParams(window.location.search);
 const animeId = params.get('id');
 const anime = animeList.find((item) => item.id === animeId);
+const filters = readFiltersFromUrl();
+const fromCatalog = params.get('from') === 'catalog';
+const backLink = document.querySelector('#back-link');
+backLink.href = fromCatalog
+  ? createPageUrl('catalog.html', filters)
+  : createPageUrl('index.html', filters, { id: anime ? anime.id : '' });
+document.querySelector('#back-label').textContent = fromCatalog ? 'К каталогу' : 'К подбору';
 
 if (anime) {
   const poster = document.querySelector('#anime-poster');

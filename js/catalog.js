@@ -19,7 +19,7 @@ function createCatalogCard(anime, filters) {
 
   const description = document.createElement('p');
   description.className = 'catalog-card__description';
-  description.textContent = anime.description;
+  description.textContent = anime.shortDescription || anime.description;
 
   const detailsLink = document.createElement('a');
   detailsLink.className = 'catalog-card__details button button--outline';

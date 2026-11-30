@@ -11,13 +11,7 @@
   <link rel="stylesheet" href="css/anime.css">
   <link rel="stylesheet" href="css/parts.css">
   <link rel="stylesheet" href="css/footer.css">
-  <script src="js/anime-data.js" defer></script>
-  <script src="js/filters.js" defer></script>
-  <script src="js/navigation.js" defer></script>
-  <script src="js/storage.js" defer></script>
-  <script src="js/script.js" defer></script>
-  <script src="js/anime-parts.js" defer></script>
-  <script src="js/anime.js" defer></script>
+  <script src="js/app.js" data-page="anime" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
@@ -103,7 +97,7 @@
     <details id="anime-sources-section" class="sources-section glass" hidden>
       <summary><img class="disclosure-chevron" src="assets/icons/chevron-down.svg" alt="" width="21" height="21">Источники информации<span class="disclosure-action"><span class="when-open">Свернуть</span><span class="when-closed">Открыть</span></span></summary>
       <div class="sources-body">
-        <p class="muted">Данные на 18 ноября 2026 года.</p>
+        <p id="source-date" class="muted">Данные на 18 ноября 2026 года.</p>
         <ul id="anime-sources" class="source-links"></ul>
         <p class="muted">Длительность рассчитана по данным сезонов, фильмов и дополнений и может быть приблизительной.</p>
       </div>

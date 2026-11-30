@@ -357,3 +357,6 @@ img {
    }
 
 }
+
+.data-status { margin-block: 40px; padding: 24px; }
+.data-status .button { margin-left: 16px; }

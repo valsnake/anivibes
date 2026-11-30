@@ -16,7 +16,7 @@ function renderAnime(anime, filters) {
   poster.src = anime.poster;
   poster.alt = 'Обложка аниме «' + anime.title + '»';
   document.querySelector('#featured-title').textContent = anime.title;
-  document.querySelector('#anime-description').textContent = anime.description;
+  document.querySelector('#anime-description').textContent = anime.shortDescription || anime.description;
   document.querySelector('#featured-meta').textContent = anime.type + ' · ' + anime.year + ' · ' + anime.genre;
   document.querySelector('#anime-details-link').href = createPageUrl('anime.html', filters, { id: anime.id, from: 'selection' });
 }

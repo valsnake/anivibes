@@ -179,12 +179,18 @@ function renderParts(anime) {
   document.querySelector('#parts-storage-status').textContent = partsStorageMessage;
   showPartsView('groups');
   const source = document.createElement('li');
-  const link = partElement('a', 'text-link', 'Shikimori — данные и связи выпусков');
-  link.href = anime.parts[0].sourceUrl;
+  const provider = anime.source?.provider || 'Shikimori';
+  const link = partElement('a', 'text-link', provider + ' — сведения о выпусках');
+  link.href = anime.source?.url || anime.parts[0].sourceUrl;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   source.append(link);
   document.querySelector('#anime-sources').replaceChildren(source);
+  const sourceDate = anime.source ? new Intl.DateTimeFormat('ru-RU', { dateStyle: 'long', timeZone: 'UTC' })
+    .format(new Date(anime.source.fetchedAt)) : '18 ноября 2026 года';
+  const prefix = anime.source?.status === 'snapshot' ? 'Сохранённый снимок от '
+    : anime.source?.status === 'partial' ? 'Частично обновлено на ' : 'Данные на ';
+  document.querySelector('#source-date').textContent = prefix + sourceDate;
   document.querySelector('#anime-sources-section').open = false;
 }
 

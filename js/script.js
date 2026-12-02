@@ -4,6 +4,33 @@ function getRandomAnime(list, shownIds) {
   return choices[Math.floor(Math.random() * choices.length)];
 }
 
+const previousAnimeKey = 'anivibes-previous-banner-v1';
+
+function readPreviousAnime() {
+  try {
+    return sessionStorage.getItem(previousAnimeKey);
+  } catch {
+    return null;
+  }
+}
+
+function rememberAnime(id) {
+  try {
+    sessionStorage.setItem(previousAnimeKey, id);
+  } catch {}
+}
+
+function getInitialAnime(matches, filters, initialId, navigationType, previousId) {
+  const selected = matches.find((anime) => anime.id === initialId);
+  const hasFilters = filterKeys.some((key) => filters[key]) || Boolean(filters.q?.trim());
+  if (selected && (hasFilters || navigationType !== 'reload')) return selected;
+  if (hasFilters) return matches[0] || null;
+
+  const excludedId = navigationType === 'reload' ? initialId || previousId : previousId;
+  const excluded = new Set(excludedId ? [excludedId] : []);
+  return getRandomAnime(matches, excluded) || matches[0] || null;
+}
+
 function renderAnime(anime, filters) {
   const card = document.querySelector('#featured-anime');
   const empty = document.querySelector('#selection-empty');
@@ -11,6 +38,7 @@ function renderAnime(anime, filters) {
   empty.hidden = anime !== null;
   history.replaceState(null, '', createPageUrl('index.html', filters, { id: anime ? anime.id : '' }));
   if (anime === null) return;
+  rememberAnime(anime.id);
 
   const poster = document.querySelector('#featured-poster');
   poster.src = anime.poster;
@@ -27,7 +55,8 @@ if (selectionForm) {
   const initialFilters = readFiltersFromUrl();
   const initialId = new URLSearchParams(window.location.search).get('id');
   const initialMatches = filterAnime(animeList.filter((anime) => !lists.watched.includes(anime.id)), initialFilters);
-  let currentAnime = initialMatches.find((anime) => anime.id === initialId) || initialMatches[0] || null;
+  const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+  let currentAnime = getInitialAnime(initialMatches, initialFilters, initialId, navigationType, readPreviousAnime());
   const status = document.querySelector('#selection-status');
   const count = document.querySelector('#match-count');
   const saveButton = document.querySelector('#save-anime');

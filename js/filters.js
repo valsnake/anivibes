@@ -14,7 +14,7 @@ const filterLabels = {
 
 function filterAnime(list, filters) {
   return list.filter((anime) => {
-    return filterKeys.every((key) => {
+    return matchesSearch(anime, filters.q) && filterKeys.every((key) => {
       return !filters[key] || anime.filters[key].includes(filters[key]);
     });
   });

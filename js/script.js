@@ -90,7 +90,7 @@ function renderLibrary() {
   let appliedFilters = readFilters();
 
   function readFilters() {
-    return getFilterValues(selectionForm);
+    return { ...getFilterValues(selectionForm), q: initialFilters.q };
   }
 
   function getMatches(filters) {
@@ -190,6 +190,8 @@ function renderLibrary() {
 
   function resetFilters() {
     resetFilterValues(selectionForm);
+    initialFilters.q = '';
+    document.querySelector('#site-search').value = '';
     selectAnime(true);
   }
 

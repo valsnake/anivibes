@@ -202,7 +202,15 @@
           "fetchedAt": "2026-11-30T18:40:22.533Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kusuriya no Hitorigoto",
+    "aliases": [
+      "Монолог фармацевта",
+      "The Apothecary Diaries",
+      "Записки аптекаря",
+      "Монолог аптекаря",
+      "Drugstore Soliloquy"
+    ]
   },
   {
     "id": "anime-my-little-monster",
@@ -291,7 +299,16 @@
           "fetchedAt": "2026-11-30T18:40:22.533Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tonari no Kaibutsu-kun",
+    "aliases": [
+      "Чудовище за соседней партой",
+      "My Little Monster",
+      "Монстр за соседней партой",
+      "Tonari no Kaibutsukun",
+      "The Monster Next Door",
+      "My Neighbor Monster-kun"
+    ]
   },
   {
     "id": "anime-magic-and-muscles",
@@ -448,7 +465,13 @@
           "fetchedAt": "2026-11-30T18:40:22.533Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mashle",
+    "aliases": [
+      "Магия и мускулы",
+      "Mashle: Magic and Muscles",
+      "MASHLE: Магия и мускулы"
+    ]
   },
   {
     "id": "anime-49596",
@@ -602,7 +625,12 @@
           "fetchedAt": "2026-11-30T18:40:22.533Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Blue Lock",
+    "aliases": [
+      "Синяя тюрьма: Блю Лок",
+      "Blue Lock"
+    ]
   },
   {
     "id": "anime-11771",
@@ -980,7 +1008,15 @@
           "fetchedAt": "2026-11-30T18:40:22.941Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kuroko no Basket",
+    "aliases": [
+      "Баскетбол Куроко",
+      "Kuroko's Basketball",
+      "Баскетбол, в который играет Куроко",
+      "Kuroko no Basuke",
+      "KuroBas"
+    ]
   },
   {
     "id": "anime-20583",
@@ -1327,7 +1363,14 @@
           "fetchedAt": "2026-11-30T18:40:23.901Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Haikyuu!!",
+    "aliases": [
+      "Волейбол!!",
+      "Haikyu!!",
+      "High Kyuu!!",
+      "HQ!!"
+    ]
   },
   {
     "id": "anime-46569",
@@ -1418,7 +1461,14 @@
           "fetchedAt": "2026-11-30T18:40:23.901Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Jigokuraku",
+    "aliases": [
+      "Адский рай",
+      "Hell's Paradise",
+      "Paradition",
+      "Heavenhell"
+    ]
   },
   {
     "id": "anime-50265",
@@ -1606,7 +1656,11 @@
           "fetchedAt": "2026-11-30T18:40:23.901Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Spy x Family",
+    "aliases": [
+      "Семья шпиона"
+    ]
   },
   {
     "id": "anime-11111",
@@ -1696,7 +1750,13 @@
           "fetchedAt": "2026-11-30T18:40:23.901Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Another",
+    "aliases": [
+      "Иная",
+      "Another",
+      "Другая"
+    ]
   },
   {
     "id": "anime-34572",
@@ -1865,7 +1925,12 @@
           "fetchedAt": "2026-11-30T18:40:25.086Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Black Clover",
+    "aliases": [
+      "Чёрный клевер",
+      "Black Clover"
+    ]
   },
   {
     "id": "anime-51553",
@@ -1951,7 +2016,13 @@
           "fetchedAt": "2026-11-30T18:40:25.086Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tongari Boushi no Atelier",
+    "aliases": [
+      "Ателье колдовских колпаков",
+      "Witch Hat Atelier",
+      "Atelier of Witch Hat"
+    ]
   },
   {
     "id": "anime-23755",
@@ -2280,7 +2351,13 @@
           "fetchedAt": "2026-11-30T18:40:25.086Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Nanatsu no Taizai",
+    "aliases": [
+      "Семь смертных грехов",
+      "The Seven Deadly Sins",
+      "Nanatsu no Taizai"
+    ]
   },
   {
     "id": "anime-22199",
@@ -2385,7 +2462,13 @@
           "fetchedAt": "2026-11-30T18:40:26.315Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Akame ga Kill!",
+    "aliases": [
+      "Убийца Акамэ!",
+      "Akame ga Kill!",
+      "Akame ga Kiru!"
+    ]
   },
   {
     "id": "anime-37430",
@@ -2766,7 +2849,13 @@
           "fetchedAt": "2026-11-30T18:40:26.315Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tensei shitara Slime Datta Ken",
+    "aliases": [
+      "О моём перерождении в слизь",
+      "That Time I Got Reincarnated as a Slime",
+      "Tensura"
+    ]
   },
   {
     "id": "anime-35790",
@@ -2905,7 +2994,13 @@
           "fetchedAt": "2026-11-30T18:40:27.484Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tate no Yuusha no Nariagari",
+    "aliases": [
+      "Восхождение героя щита",
+      "The Rising of the Shield Hero",
+      "Становление героя щита"
+    ]
   },
   {
     "id": "anime-52299",
@@ -3046,7 +3141,14 @@
           "fetchedAt": "2026-11-30T18:40:27.484Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ore dake Level Up na Ken",
+    "aliases": [
+      "Поднятие уровня в одиночку",
+      "Solo Leveling",
+      "I Level Up Alone",
+      "Na Honjaman Level Up"
+    ]
   },
   {
     "id": "anime-6045",
@@ -3199,7 +3301,14 @@
           "fetchedAt": "2026-11-30T18:40:27.484Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kimi ni Todoke",
+    "aliases": [
+      "Достучаться до тебя",
+      "Kimi ni Todoke: From Me to You",
+      "Дотянуться до тебя",
+      "Reaching You"
+    ]
   },
   {
     "id": "anime-34599",
@@ -3405,7 +3514,13 @@
           "fetchedAt": "2026-11-30T18:40:27.484Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Made in Abyss",
+    "aliases": [
+      "Созданный в Бездне",
+      "Made in Abyss",
+      "Рождённый в Бездне"
+    ]
   },
   {
     "id": "anime-31240",
@@ -3707,7 +3822,16 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Re:Zero kara Hajimeru Isekai Seikatsu",
+    "aliases": [
+      "Re:Zero. Жизнь с нуля в альтернативном мире",
+      "Re:ZERO -Starting Life in Another World-",
+      "С нуля: Пособие по выживанию в альтернативном мире",
+      "Re: Жизнь в альтернативном мире с нуля",
+      "Re: Life in a different world from zero",
+      "ReZero"
+    ]
   },
   {
     "id": "anime-38671",
@@ -3845,7 +3969,16 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Enen no Shouboutai",
+    "aliases": [
+      "Пламенная бригада пожарных",
+      "Fire Force",
+      "Пожарная бригада",
+      "Бригада пылающего пламени",
+      "Огненная бригада пожарных",
+      "Fire Brigade of Flames"
+    ]
   },
   {
     "id": "anime-44511",
@@ -3952,7 +4085,13 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Chainsaw Man",
+    "aliases": [
+      "Человек-бензопила",
+      "Chainsaw Man",
+      "CSM"
+    ]
   },
   {
     "id": "anime-59062",
@@ -4039,7 +4178,12 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Gachiakuta",
+    "aliases": [
+      "Гатиакута",
+      "Gachiakuta"
+    ]
   },
   {
     "id": "anime-12477",
@@ -4129,7 +4273,13 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sakasama no Patema",
+    "aliases": [
+      "Патэма наоборот",
+      "Patema Inverted",
+      "Перевёрнутая Патэма"
+    ]
   },
   {
     "id": "anime-32281",
@@ -4201,7 +4351,12 @@
           "fetchedAt": "2026-11-30T18:40:28.697Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kimi no Na wa.",
+    "aliases": [
+      "Твоё имя",
+      "Your Name."
+    ]
   },
   {
     "id": "anime-28805",
@@ -4274,7 +4429,14 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Bakemono no Ko",
+    "aliases": [
+      "Ученик чудовища",
+      "The Boy and the Beast",
+      "Дитя чудовища",
+      "Child of a Beast"
+    ]
   },
   {
     "id": "anime-23283",
@@ -4347,7 +4509,17 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Zankyou no Terror",
+    "aliases": [
+      "Эхо террора",
+      "Terror in Resonance",
+      "Токийский террор",
+      "Резонанс ужаса",
+      "Террор в Токио",
+      "Terror in Tokyo",
+      "Terror of Resonance"
+    ]
   },
   {
     "id": "anime-31043",
@@ -4437,7 +4609,15 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Boku dake ga Inai Machi",
+    "aliases": [
+      "Город, в котором меня нет",
+      "Erased",
+      "Город, в котором пропал лишь я",
+      "The Town Where Only I am Missing",
+      "BokuMachi"
+    ]
   },
   {
     "id": "anime-39235",
@@ -4511,7 +4691,12 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ni no Kuni",
+    "aliases": [
+      "Вторая страна",
+      "Ни-но Куни"
+    ]
   },
   {
     "id": "anime-14289",
@@ -4616,7 +4801,14 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Suki tte Ii na yo.",
+    "aliases": [
+      "Скажи: «Я люблю тебя»",
+      "Say \"I Love You.\"",
+      "Suki-tte Ii na yo.",
+      "Sukinayo"
+    ]
   },
   {
     "id": "anime-28907",
@@ -4723,7 +4915,13 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
+    "aliases": [
+      "Врата: Там бьются наши воины",
+      "GATE",
+      "Gate: Thus the JSDF Fought There!"
+    ]
   },
   {
     "id": "anime-2890",
@@ -4796,7 +4994,13 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Gake no Ue no Ponyo",
+    "aliases": [
+      "Рыбка Поньо на утёсе",
+      "Ponyo",
+      "Ponyo on the Cliff by the Sea"
+    ]
   },
   {
     "id": "anime-18153",
@@ -4950,7 +5154,14 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kyoukai no Kanata",
+    "aliases": [
+      "По ту сторону границы",
+      "Beyond the Boundary",
+      "За гранью",
+      "Beyond the Horizon"
+    ]
   },
   {
     "id": "anime-20507",
@@ -5087,7 +5298,12 @@
           "fetchedAt": "2026-11-30T18:40:29.926Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Noragami",
+    "aliases": [
+      "Бездомный бог",
+      "Noragami"
+    ]
   },
   {
     "id": "anime-14713",
@@ -5225,7 +5441,13 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kamisama Hajimemashita",
+    "aliases": [
+      "Очень приятно, Бог",
+      "Kamisama Kiss",
+      "Приятно познакомиться, Бог"
+    ]
   },
   {
     "id": "anime-2756",
@@ -5297,7 +5519,15 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Cheonnyeon-yeowoo Yeowoobi",
+    "aliases": [
+      "Девочка-лисичка",
+      "Yobi, The Five Tailed Fox",
+      "Yobi",
+      "The Five Tailed Fox",
+      "Cheonnyeonyeou Yeoubi"
+    ]
   },
   {
     "id": "anime-6547",
@@ -5402,7 +5632,12 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Angel Beats!",
+    "aliases": [
+      "Ангельские ритмы!",
+      "Angel Beats!"
+    ]
   },
   {
     "id": "anime-10793",
@@ -5524,7 +5759,14 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Guilty Crown",
+    "aliases": [
+      "Корона грешника",
+      "Guilty Crown",
+      "Корона вины",
+      "Корона греха"
+    ]
   },
   {
     "id": "anime-12189",
@@ -5613,7 +5855,18 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Hyouka",
+    "aliases": [
+      "Хёка",
+      "Hyouka",
+      "Хёка: Тебе не сбежать",
+      "Хёка: Тебе не уйти",
+      "Hyou-ka",
+      "Hyouka: You can't escape",
+      "Hyou-ka: You can't escape",
+      "Hyoka"
+    ]
   },
   {
     "id": "anime-34933",
@@ -5738,7 +5991,14 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kakegurui",
+    "aliases": [
+      "Безумный азарт",
+      "Kakegurui",
+      "Маньяк ставок",
+      "Маньяк азартных игр"
+    ]
   },
   {
     "id": "anime-10620",
@@ -5863,7 +6123,15 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mirai Nikki (TV)",
+    "aliases": [
+      "Дневник будущего",
+      "The Future Diary",
+      "Mirai Nikki",
+      "Mirai Nikki (2011)",
+      "Future Diary"
+    ]
   },
   {
     "id": "anime-28223",
@@ -5955,7 +6223,14 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Death Parade",
+    "aliases": [
+      "Смертельный парад",
+      "Death Parade",
+      "Шествие смерти",
+      "Desu Parеdo"
+    ]
   },
   {
     "id": "anime-34542",
@@ -6030,7 +6305,13 @@
           "fetchedAt": "2026-11-30T18:40:31.126Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Inuyashiki",
+    "aliases": [
+      "Инуясики",
+      "Inuyashiki: Last Hero",
+      "Инуясики: Последний герой"
+    ]
   },
   {
     "id": "anime-6880",
@@ -6123,7 +6404,13 @@
           "fetchedAt": "2026-11-30T18:40:32.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Deadman Wonderland",
+    "aliases": [
+      "Страна чудес смертников",
+      "Deadman Wonderland",
+      "Deddoman Wandarando"
+    ]
   },
   {
     "id": "anime-7054",
@@ -6228,7 +6515,16 @@
           "fetchedAt": "2026-11-30T18:40:32.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kaichou wa Maid-sama!",
+    "aliases": [
+      "Президент студсовета — горничная!",
+      "Maid Sama!",
+      "Староста-горничная",
+      "Президент студенческого совета — горничная!",
+      "Президент — горничная!",
+      "Class President is a Maid!"
+    ]
   },
   {
     "id": "anime-35968",
@@ -6319,7 +6615,18 @@
           "fetchedAt": "2026-11-30T18:40:32.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Wotaku ni Koi wa Muzukashii",
+    "aliases": [
+      "Так сложно любить отаку",
+      "Wotakoi: Love is Hard for Otaku",
+      "Очень трудно любить отаку",
+      "Любовь — проблема для отаку",
+      "Любовь и отаку",
+      "It's Difficult to Love an Otaku",
+      "WotaKoi",
+      "Love is Hard for Otaku"
+    ]
   },
   {
     "id": "anime-32729",
@@ -6411,7 +6718,12 @@
           "fetchedAt": "2026-11-30T18:40:32.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Orange",
+    "aliases": [
+      "Орендж",
+      "Orange"
+    ]
   },
   {
     "id": "anime-18507",
@@ -6724,7 +7036,15 @@
           "fetchedAt": "2026-11-30T18:40:32.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Free!",
+    "aliases": [
+      "Вольный стиль!",
+      "Free! - Iwatobi Swim Club",
+      "Свободный стиль!",
+      "Всплеск!",
+      "Плавательный клуб старшей школы Иватоби"
+    ]
   },
   {
     "id": "anime-23673",
@@ -6829,7 +7149,13 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ookami Shoujo to Kuro Ouji",
+    "aliases": [
+      "Волчица и чёрный принц",
+      "Wolf Girl & Black Prince",
+      "Ookami Shoujo to Kuroouji"
+    ]
   },
   {
     "id": "anime-28497",
@@ -6917,7 +7243,14 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Rokka no Yuusha",
+    "aliases": [
+      "Герои шести лепестков",
+      "Rokka: Braves of the Six Flowers",
+      "Герои шестицветия",
+      "Rokka no Yusha"
+    ]
   },
   {
     "id": "anime-27631",
@@ -7087,7 +7420,12 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "God Eater",
+    "aliases": [
+      "Пожиратель богов",
+      "God Eater"
+    ]
   },
   {
     "id": "anime-24833",
@@ -7273,7 +7611,14 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ansatsu Kyoushitsu",
+    "aliases": [
+      "Класс убийц",
+      "Assassination Classroom",
+      "Убийство в классной комнате",
+      "Ansatsu Kyoushitsu"
+    ]
   },
   {
     "id": "anime-23273",
@@ -7365,7 +7710,15 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Shigatsu wa Kimi no Uso",
+    "aliases": [
+      "Твоя апрельская ложь",
+      "Your Lie in April",
+      "Твои апрельские грёзы",
+      "Апрель — это твоя ложь",
+      "Kimiuso"
+    ]
   },
   {
     "id": "anime-37520",
@@ -7473,7 +7826,14 @@
           "fetchedAt": "2026-11-30T18:40:33.490Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Dororo",
+    "aliases": [
+      "Дороро",
+      "Dororo",
+      "Дороро и Хяккимару",
+      "Dororo to Hyakkimaru"
+    ]
   },
   {
     "id": "anime-37779",
@@ -7579,7 +7939,12 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Yakusoku no Neverland",
+    "aliases": [
+      "Обещанный Неверленд",
+      "The Promised Neverland"
+    ]
   },
   {
     "id": "anime-15809",
@@ -7714,7 +8079,16 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Hataraku Maou-sama!",
+    "aliases": [
+      "Повелитель тьмы на подработке!",
+      "The Devil is a Part-Timer!",
+      "Сатана на подработке!",
+      "Сатана на полставки!",
+      "Князь тьмы меняет профессию!",
+      "Работящий Лорд-Демон!"
+    ]
   },
   {
     "id": "anime-9919",
@@ -7933,7 +8307,13 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ao no Exorcist",
+    "aliases": [
+      "Синий экзорцист",
+      "Blue Exorcist",
+      "Ao no Futsumashi"
+    ]
   },
   {
     "id": "anime-1689",
@@ -8004,7 +8384,16 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Byousoku 5 Centimeter",
+    "aliases": [
+      "Пять сантиметров в секунду",
+      "5 Centimeters per Second",
+      "Five Centimeters Per Second",
+      "Byousoku 5 Centimeter - a chain of short stories about their distance",
+      "5 Centimetres Per Second",
+      "5 cm per second"
+    ]
   },
   {
     "id": "anime-35849",
@@ -8077,7 +8466,12 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Darling in the FranXX",
+    "aliases": [
+      "Милый во Франксе",
+      "DARLING in the FRANXX"
+    ]
   },
   {
     "id": "anime-28851",
@@ -8166,7 +8560,13 @@
           "fetchedAt": "2026-11-30T18:40:34.708Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Koe no Katachi",
+    "aliases": [
+      "Форма голоса",
+      "A Silent Voice",
+      "The Shape of Voice"
+    ]
   },
   {
     "id": "anime-37450",
@@ -8320,7 +8720,13 @@
           "fetchedAt": "2026-11-30T18:40:35.894Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+    "aliases": [
+      "Этот глупый свин не понимает мечту девочки-зайки",
+      "Rascal Does Not Dream of Bunny Girl Senpai",
+      "Эта глупая свинья не понимает мечту девочки-зайки!"
+    ]
   },
   {
     "id": "anime-31964",
@@ -8826,7 +9232,12 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Boku no Hero Academia",
+    "aliases": [
+      "Моя геройская академия",
+      "My Hero Academia"
+    ]
   },
   {
     "id": "anime-16782",
@@ -8900,7 +9311,14 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kotonoha no Niwa",
+    "aliases": [
+      "Сад изящных слов",
+      "The Garden of Words",
+      "Koto no Ha no Niwa",
+      "The Garden of Kotonoha"
+    ]
   },
   {
     "id": "anime-38826",
@@ -8974,7 +9392,12 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tenki no Ko",
+    "aliases": [
+      "Дитя погоды",
+      "Weathering with You"
+    ]
   },
   {
     "id": "anime-42897",
@@ -9078,7 +9501,13 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Horimiya",
+    "aliases": [
+      "Хоримия",
+      "Horimiya",
+      "Hori-san and Miyamura-kun"
+    ]
   },
   {
     "id": "anime-10408",
@@ -9152,7 +9581,14 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Hotarubi no Mori e",
+    "aliases": [
+      "В лес, где мерцают светлячки",
+      "Into the Forest of Fireflies' Light",
+      "В лесу мерцания светлячков",
+      "The Light of a Firefly Forest"
+    ]
   },
   {
     "id": "anime-2236",
@@ -9228,7 +9664,17 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Toki wo Kakeru Shoujo",
+    "aliases": [
+      "Девочка, покорившая время",
+      "The Girl Who Leapt Through Time",
+      "Toki wo Kakeru Shojo",
+      "TokiKake",
+      "Toki o Kakeru Shojo",
+      "The Girl Who Cut Time",
+      "The Little Girl Who Conquered Time"
+    ]
   },
   {
     "id": "anime-37105",
@@ -9349,7 +9795,12 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Grand Blue",
+    "aliases": [
+      "Необъятный океан",
+      "Grand Blue Dreaming"
+    ]
   },
   {
     "id": "anime-37521",
@@ -9472,7 +9923,12 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Vinland Saga",
+    "aliases": [
+      "Сага о Винланде",
+      "Vinrando Saga"
+    ]
   },
   {
     "id": "anime-52991",
@@ -9595,7 +10051,14 @@
           "fetchedAt": "2026-11-30T18:40:37.094Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sousou no Frieren",
+    "aliases": [
+      "Провожающая в последний путь Фрирен",
+      "Frieren: Beyond Journey's End",
+      "Фрирен, провожающая в последний путь",
+      "Frieren at the Funeral"
+    ]
   },
   {
     "id": "anime-28623",
@@ -9720,7 +10183,14 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Koutetsujou no Kabaneri",
+    "aliases": [
+      "Кабанэри железной крепости",
+      "Kabaneri of the Iron Fortress",
+      "Кабанери железной крепости",
+      "Кабанэри из стальной крепости"
+    ]
   },
   {
     "id": "anime-42395",
@@ -9793,7 +10263,12 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Shakunetsu Kabaddi",
+    "aliases": [
+      "Пылающий кабадди",
+      "Burning Kabaddi"
+    ]
   },
   {
     "id": "anime-38691",
@@ -9992,7 +10467,12 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Dr. Stone",
+    "aliases": [
+      "Доктор Стоун",
+      "Dr. Stone"
+    ]
   },
   {
     "id": "anime-57334",
@@ -10096,7 +10576,12 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Dandadan",
+    "aliases": [
+      "Дандадан",
+      "Dan Da Dan"
+    ]
   },
   {
     "id": "anime-37208",
@@ -10222,7 +10707,18 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mo Dao Zu Shi",
+    "aliases": [
+      "Магистр дьявольского культа",
+      "The Master of Diabolism",
+      "Основатель тёмного пути",
+      "Неукротимый",
+      "Modao Zushi",
+      "Grandmaster of Demonic Cultivation",
+      "The Founder of Diabolism",
+      "The Founder of Evil Magic"
+    ]
   },
   {
     "id": "anime-205",
@@ -10296,7 +10792,13 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Samurai Champloo",
+    "aliases": [
+      "Самурай Чамплу",
+      "Samurai Champloo",
+      "Samurai Chanpuru"
+    ]
   },
   {
     "id": "anime-512",
@@ -10371,7 +10873,14 @@
           "fetchedAt": "2026-11-30T18:40:38.334Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Majo no Takkyuubin",
+    "aliases": [
+      "Ведьмина служба доставки",
+      "Kiki's Delivery Service",
+      "Служба доставки Кики",
+      "Witch's Express Delivery"
+    ]
   },
   {
     "id": "anime-11757",
@@ -10848,7 +11357,15 @@
           "fetchedAt": "2026-11-30T18:40:39.542Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sword Art Online",
+    "aliases": [
+      "Мастера Меча Онлайн",
+      "Sword Art Online",
+      "Искусство Меча Онлайн",
+      "S.A.O",
+      "SAO"
+    ]
   },
   {
     "id": "anime-5680",
@@ -11019,7 +11536,15 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "K-On!",
+    "aliases": [
+      "Кэйон!",
+      "K-ON!",
+      "Клуб лёгкой музыки",
+      "Keion",
+      "K-ON! Season 1"
+    ]
   },
   {
     "id": "anime-7674",
@@ -11173,7 +11698,13 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Bakuman.",
+    "aliases": [
+      "Бакуман",
+      "Bakuman.",
+      "Bakuman Season 1"
+    ]
   },
   {
     "id": "anime-41353",
@@ -11246,7 +11777,14 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "The God of High School",
+    "aliases": [
+      "Бог старшей школы",
+      "The God of High School",
+      "Царь горы",
+      "GOHS"
+    ]
   },
   {
     "id": "anime-52588",
@@ -11436,7 +11974,16 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kaijuu 8-gou",
+    "aliases": [
+      "Кайдзю номер восемь",
+      "Kaiju No. 8",
+      "8Kaijuu",
+      "Monster #8",
+      "Kaiju No. Eight",
+      "Kaiju #8"
+    ]
   },
   {
     "id": "anime-10162",
@@ -11525,7 +12072,13 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Usagi Drop",
+    "aliases": [
+      "Брошенный кролик",
+      "Bunny Drop",
+      "Брошенная зайка"
+    ]
   },
   {
     "id": "anime-58939",
@@ -11631,7 +12184,12 @@
           "fetchedAt": "2026-11-30T18:40:40.698Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sakamoto Days",
+    "aliases": [
+      "Дни Сакамото",
+      "Sakamoto Days"
+    ]
   },
   {
     "id": "anime-31478",
@@ -11836,7 +12394,15 @@
           "fetchedAt": "2026-11-30T18:40:41.906Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Bungou Stray Dogs",
+    "aliases": [
+      "Великий из бродячих псов",
+      "Bungo Stray Dogs",
+      "Бродячие псы: Литературные гении",
+      "Бродячие псы литературы",
+      "Literary Stray Dogs"
+    ]
   },
   {
     "id": "anime-33255",
@@ -11991,7 +12557,14 @@
           "fetchedAt": "2026-11-30T18:40:41.906Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Saiki Kusuo no Ψ-nan",
+    "aliases": [
+      "Ох уж этот экстрасенс Сайки Кусуо!",
+      "The Disastrous Life of Saiki K.",
+      "Несладкая жизнь псионика Сайки Кусуо",
+      "Saiki Kusuo no Psi Nan"
+    ]
   },
   {
     "id": "anime-3588",
@@ -12097,7 +12670,12 @@
           "fetchedAt": "2026-11-30T18:40:41.906Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Soul Eater",
+    "aliases": [
+      "Пожиратель душ",
+      "Soul Eater"
+    ]
   },
   {
     "id": "anime-849",
@@ -12269,7 +12847,13 @@
           "fetchedAt": "2026-11-30T18:40:41.906Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Suzumiya Haruhi no Yuuutsu",
+    "aliases": [
+      "Меланхолия Харухи Судзумии",
+      "The Melancholy of Haruhi Suzumiya",
+      "Suzumiya Haruhi no Yuuutsu"
+    ]
   },
   {
     "id": "anime-37965",
@@ -12341,7 +12925,12 @@
           "fetchedAt": "2026-11-30T18:40:43.133Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kaze ga Tsuyoku Fuiteiru",
+    "aliases": [
+      "Почувствуй ветер",
+      "Run with the Wind"
+    ]
   },
   {
     "id": "anime-18179",
@@ -12574,7 +13163,13 @@
           "fetchedAt": "2026-11-30T18:40:43.133Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Yowamushi Pedal",
+    "aliases": [
+      "Трусливый велосипедист",
+      "Yowamushi Pedal",
+      "Yowapeda"
+    ]
   },
   {
     "id": "anime-48736",
@@ -12662,7 +13257,14 @@
           "fetchedAt": "2026-11-30T18:40:43.133Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sono Bisque Doll wa Koi wo Suru",
+    "aliases": [
+      "Эта фарфоровая кукла влюбилась",
+      "My Dress-Up Darling",
+      "Sono Kisekae Ningyou wa Koi wo Suru",
+      "KiseKoi"
+    ]
   },
   {
     "id": "anime-4081",
@@ -12977,7 +13579,14 @@
           "fetchedAt": "2026-11-30T18:40:44.295Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Natsume Yuujinchou",
+    "aliases": [
+      "Тетрадь дружбы Нацумэ",
+      "Natsume's Book of Friends",
+      "Natsume Yujincho",
+      "Natsume Yujin-cho"
+    ]
   },
   {
     "id": "anime-33206",
@@ -13161,7 +13770,14 @@
           "fetchedAt": "2026-11-30T18:40:44.295Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kobayashi-san Chi no Maid Dragon",
+    "aliases": [
+      "Дракон-горничная госпожи Кобаяси",
+      "Miss Kobayashi's Dragon Maid",
+      "Кобаяши и её горничная-дракон",
+      "The maid dragon of Kobayashi-san"
+    ]
   },
   {
     "id": "anime-15583",
@@ -13400,7 +14016,13 @@
           "fetchedAt": "2026-11-30T18:40:44.295Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Date A Live",
+    "aliases": [
+      "Рандеву с жизнью",
+      "Date A Live",
+      "Свидание с духом"
+    ]
   },
   {
     "id": "anime-42923",
@@ -13521,7 +14143,14 @@
           "fetchedAt": "2026-11-30T18:40:45.498Z"
         }
       ]
-    }
+    },
+    "originalTitle": "SK∞",
+    "aliases": [
+      "Скейт: Бесконечность",
+      "SK8 the Infinity",
+      "SK Eight",
+      "Skate"
+    ]
   },
   {
     "id": "anime-54112",
@@ -13611,7 +14240,16 @@
           "fetchedAt": "2026-11-30T18:40:45.498Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+    "aliases": [
+      "Предсмертный список зомби",
+      "Zom 100: Bucket List of the Dead",
+      "Зомби-апокалипсис и сто предсмертных дел",
+      "Зомби-апокалипсис и список из ста дел, что я выполню перед смертью",
+      "Bucket List of The Dead",
+      "Zombie 100: 100 Things I Want to do Before I Become a Zombie"
+    ]
   },
   {
     "id": "anime-20",
@@ -14135,7 +14773,13 @@
           "fetchedAt": "2026-11-30T18:40:46.709Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Naruto",
+    "aliases": [
+      "Наруто",
+      "Naruto",
+      "NARUTO"
+    ]
   },
   {
     "id": "anime-40748",
@@ -14323,7 +14967,14 @@
           "fetchedAt": "2026-11-30T18:40:46.709Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Jujutsu Kaisen",
+    "aliases": [
+      "Магическая битва",
+      "Jujutsu Kaisen",
+      "Sorcery Fight",
+      "JJK"
+    ]
   },
   {
     "id": "anime-38000",
@@ -14607,7 +15258,13 @@
           "fetchedAt": "2026-11-30T18:40:48.598Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kimetsu no Yaiba",
+    "aliases": [
+      "Клинок, рассекающий демонов",
+      "Demon Slayer: Kimetsu no Yaiba",
+      "Blade of Demon Destruction"
+    ]
   },
   {
     "id": "anime-39535",
@@ -14796,7 +15453,12 @@
           "fetchedAt": "2026-11-30T18:40:48.598Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+    "aliases": [
+      "Реинкарнация безработного: История о приключениях в другом мире",
+      "Mushoku Tensei: Jobless Reincarnation"
+    ]
   },
   {
     "id": "anime-6702",
@@ -15013,7 +15675,14 @@
           "fetchedAt": "2026-11-30T18:40:48.598Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Fairy Tail",
+    "aliases": [
+      "Хвост Феи",
+      "Fairy Tail",
+      "Сказка о Хвосте феи",
+      "Фейри Тейл"
+    ]
   },
   {
     "id": "anime-28825",
@@ -15134,7 +15803,13 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Himouto! Umaru-chan",
+    "aliases": [
+      "Двуличная сестрёнка Умару!",
+      "Himouto! Umaru-chan",
+      "My Two-Faced Little Sister"
+    ]
   },
   {
     "id": "anime-40010",
@@ -15204,7 +15879,12 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Ishuzoku Reviewers",
+    "aliases": [
+      "Межвидовые рецензенты",
+      "Interspecies Reviewers"
+    ]
   },
   {
     "id": "anime-48849",
@@ -15277,7 +15957,12 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sonny Boy",
+    "aliases": [
+      "Сонни Бой",
+      "Sonny Boy"
+    ]
   },
   {
     "id": "anime-40221",
@@ -15382,7 +16067,13 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kami no Tou",
+    "aliases": [
+      "Башня Бога",
+      "Tower of God",
+      "Sin-ui Tap"
+    ]
   },
   {
     "id": "anime-40052",
@@ -15473,7 +16164,13 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Great Pretender",
+    "aliases": [
+      "Великий притворщик",
+      "Великий самозванец",
+      "Великий аферист"
+    ]
   },
   {
     "id": "anime-13759",
@@ -15545,7 +16242,13 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Sakura-sou no Pet na Kanojo",
+    "aliases": [
+      "Кошечка из Сакурасо",
+      "The Pet Girl of Sakurasou",
+      "Sakurasou no Pet na Kanojo"
+    ]
   },
   {
     "id": "anime-36649",
@@ -15622,7 +16325,13 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Banana Fish",
+    "aliases": [
+      "Банановая рыба",
+      "Banana Fish",
+      "Рыбка-бананка"
+    ]
   },
   {
     "id": "anime-26243",
@@ -15777,7 +16486,15 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Owari no Seraph",
+    "aliases": [
+      "Последний Серафим",
+      "Seraph of the End: Vampire Reign",
+      "Серафим конца времён",
+      "Серафим конца",
+      "Seraph of the End"
+    ]
   },
   {
     "id": "anime-17265",
@@ -15900,7 +16617,16 @@
           "fetchedAt": "2026-11-30T18:40:49.141Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Log Horizon",
+    "aliases": [
+      "Покорение горизонта",
+      "Log Horizon",
+      "Хроники Горизонта",
+      "Лог Горизонта",
+      "Логин Горизонт",
+      "За горизонтом"
+    ]
   },
   {
     "id": "anime-42249",
@@ -16055,7 +16781,12 @@
           "fetchedAt": "2026-11-30T18:40:50.344Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Tokyo Revengers",
+    "aliases": [
+      "Токийские мстители",
+      "Tokyo Revengers"
+    ]
   },
   {
     "id": "anime-8074",
@@ -16147,7 +16878,17 @@
           "fetchedAt": "2026-11-30T18:40:50.344Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Highschool of the Dead",
+    "aliases": [
+      "Школа мертвецов",
+      "High School of the Dead",
+      "Школа мертвяков",
+      "Школа мёртвых",
+      "Gakuen Mokushiroku: Highschool of the Dead",
+      "HOTD",
+      "HSOTD"
+    ]
   },
   {
     "id": "anime-35062",
@@ -16350,7 +17091,14 @@
           "fetchedAt": "2026-11-30T18:40:50.344Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mahoutsukai no Yome",
+    "aliases": [
+      "Невеста чародея",
+      "The Ancient Magus' Bride",
+      "The Magician's Bride",
+      "Mahoyome"
+    ]
   },
   {
     "id": "anime-44388",
@@ -16438,7 +17186,13 @@
           "fetchedAt": "2026-11-30T18:40:50.344Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Biao Ren",
+    "aliases": [
+      "Клинки Хранителей",
+      "Blades of the Guardians",
+      "Hyoujin: Blades of the Guardians"
+    ]
   },
   {
     "id": "anime-30276",
@@ -16658,7 +17412,14 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "One Punch Man",
+    "aliases": [
+      "Ванпанчмен",
+      "One-Punch Man",
+      "One Punch-Man",
+      "OPM"
+    ]
   },
   {
     "id": "anime-37349",
@@ -16781,7 +17542,12 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Goblin Slayer",
+    "aliases": [
+      "Убийца гоблинов",
+      "Goblin Slayer"
+    ]
   },
   {
     "id": "anime-40911",
@@ -16889,7 +17655,13 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Yuukoku no Moriarty",
+    "aliases": [
+      "Патриотизм Мориарти",
+      "Moriarty the Patriot",
+      "Moriarty's Patriotism"
+    ]
   },
   {
     "id": "anime-4898",
@@ -17125,7 +17897,14 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kuroshitsuji",
+    "aliases": [
+      "Тёмный дворецкий",
+      "Black Butler",
+      "Kuro Shitsuji",
+      "Kuroshitsuzi"
+    ]
   },
   {
     "id": "anime-2025",
@@ -17246,7 +18025,12 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Darker than Black: Kuro no Keiyakusha",
+    "aliases": [
+      "Темнее чёрного",
+      "Darker than Black"
+    ]
   },
   {
     "id": "anime-42310",
@@ -17336,7 +18120,11 @@
           "fetchedAt": "2026-11-30T18:40:51.565Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Cyberpunk: Edgerunners",
+    "aliases": [
+      "Киберпанк: Бегущие по краю"
+    ]
   },
   {
     "id": "anime-269",
@@ -17665,7 +18453,12 @@
           "fetchedAt": "2026-11-30T18:40:52.766Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Bleach",
+    "aliases": [
+      "Блич",
+      "Bleach"
+    ]
   },
   {
     "id": "anime-38594",
@@ -17739,7 +18532,12 @@
           "fetchedAt": "2026-11-30T18:40:52.766Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Kimi to, Nami ni Noretara",
+    "aliases": [
+      "Оседлав волну с тобой",
+      "Ride Your Wave"
+    ]
   },
   {
     "id": "blue-eye-samurai",
@@ -17829,7 +18627,11 @@
       "status": "snapshot",
       "notes": [],
       "partSources": []
-    }
+    },
+    "originalTitle": "Blue Eye Samurai",
+    "aliases": [
+      "Blue Eye Samurai"
+    ]
   },
   {
     "id": "anime-34541",
@@ -17917,7 +18719,12 @@
           "fetchedAt": "2026-11-30T18:40:52.766Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mary to Majo no Hana",
+    "aliases": [
+      "Мэри и ведьмин цветок",
+      "Mary and the Witch's Flower"
+    ]
   },
   {
     "id": "anime-37407",
@@ -17989,7 +18796,14 @@
           "fetchedAt": "2026-11-30T18:40:52.766Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Penguin Highway",
+    "aliases": [
+      "Тайная жизнь пингвинов",
+      "Пингвинье шоссе",
+      "Шоссе пингвинов",
+      "Пингвинья тропа"
+    ]
   },
   {
     "id": "flow",
@@ -18059,7 +18873,11 @@
       "status": "snapshot",
       "notes": [],
       "partSources": []
-    }
+    },
+    "originalTitle": "Flow",
+    "aliases": [
+      "Flow"
+    ]
   },
   {
     "id": "anime-20785",
@@ -18280,7 +19098,16 @@
           "fetchedAt": "2026-11-30T18:40:53.949Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Mahouka Koukou no Rettousei",
+    "aliases": [
+      "Непутёвый ученик в школе магии",
+      "The Irregular at Magic High School",
+      "Посредственность из школы магов",
+      "Бездарный ученик старшей школы магии",
+      "Бездарь в старшей школе магии",
+      "Mahouka Koukou no Rettousei"
+    ]
   },
   {
     "id": "anime-30016",
@@ -18384,7 +19211,17 @@
           "fetchedAt": "2026-11-30T18:40:53.949Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Nanbaka",
+    "aliases": [
+      "Намбака",
+      "Nanbaka",
+      "Числа",
+      "Номернутые",
+      "Nambaka",
+      "Numbaka",
+      "The Numbers"
+    ]
   },
   {
     "id": "anime-35203",
@@ -18475,7 +19312,14 @@
           "fetchedAt": "2026-11-30T18:40:53.949Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Isekai wa Smartphone to Tomo ni.",
+    "aliases": [
+      "В другом мире со смартфоном",
+      "In Another World With My Smartphone",
+      "Со своим смартфоном в параллельном мире",
+      "In a Different World with a Smartphone."
+    ]
   },
   {
     "id": "anime-24781",
@@ -18551,7 +19395,14 @@
           "fetchedAt": "2026-11-30T18:40:53.949Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Imawa no Kuni no Alice",
+    "aliases": [
+      "Алиса в Пограничье",
+      "Alice in Borderland",
+      "Арису в Пограничье",
+      "Элис в Пограничье"
+    ]
   },
   {
     "id": "anime-16592",
@@ -18708,7 +19559,17 @@
           "fetchedAt": "2026-11-30T18:40:53.949Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation",
+    "aliases": [
+      "Данганронпа: Школа надежды и безнадёжные школьники",
+      "Danganronpa: The Animation",
+      "Данганронпа",
+      "Школа отчаяния",
+      "Пуля-доказательство: Академия надежды и отчаявшиеся старшеклассники",
+      "Опровергающая пуля: Академия надежды и отчаявшиеся старшеклассники",
+      "Dangan Ronpa: The Animation"
+    ]
   },
   {
     "id": "anime-13601",
@@ -18914,6 +19775,13 @@
           "fetchedAt": "2026-11-30T18:40:55.144Z"
         }
       ]
-    }
+    },
+    "originalTitle": "Psycho-Pass",
+    "aliases": [
+      "Психопаспорт",
+      "Psycho-Pass",
+      "Psychopath",
+      "Saiko Pasu"
+    ]
   }
 ]

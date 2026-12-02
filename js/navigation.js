@@ -7,6 +7,7 @@ function readFiltersFromUrl() {
       ? value
       : '';
   }
+  filters.q = params.get('q') || '';
   return filters;
 }
 

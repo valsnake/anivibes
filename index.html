@@ -16,7 +16,13 @@
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 
   <header class="site-header container glass">
-    <div class="header-search-placeholder" aria-hidden="true"></div>
+    <form class="header-search" action="catalog.html" role="search">
+      <label class="search-field">
+        <span class="visually-hidden">Поиск аниме</span>
+        <img src="assets/icons/search.svg" alt="" width="23" height="23">
+        <input id="site-search" name="q" type="search" placeholder="Поиск аниме" autocomplete="off" disabled>
+      </label>
+    </form>
 
     <a class="brand" href="index.html" aria-label="ANIVIBES — главная">
       <img src="assets/images/logo.svg" alt="ANIVIBES" width="2012" height="475">

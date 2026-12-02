@@ -53,6 +53,8 @@ function renderCatalog(list, filters) {
 const catalogFilters = document.querySelector('#catalog-filters');
 
 if (catalogFilters) {
+  const catalogSearch = document.querySelector('#site-search');
+  catalogSearch.value = readFiltersFromUrl().q;
   createFilterFields(
     catalogFilters,
     animeList,
@@ -61,7 +63,7 @@ if (catalogFilters) {
   restoreFilterValues(catalogFilters, readFiltersFromUrl());
 
   function readCatalogFilters() {
-    return getFilterValues(catalogFilters);
+    return { ...getFilterValues(catalogFilters), q: catalogSearch.value.trim() };
   }
 
   function updateCatalog() {
@@ -72,9 +74,11 @@ if (catalogFilters) {
   }
 
   catalogFilters.addEventListener('change', updateCatalog);
+  catalogSearch.addEventListener('input', updateCatalog);
 
   document.querySelector('#reset-catalog').addEventListener('click', () => {
     resetFilterValues(catalogFilters);
+    catalogSearch.value = '';
     updateCatalog();
   });
 

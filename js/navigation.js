@@ -8,6 +8,8 @@ function readFiltersFromUrl() {
       : '';
   }
   filters.q = params.get('q') || '';
+  const view = params.get('list');
+  filters.list = view === 'saved' || view === 'watched' ? view : '';
   return filters;
 }
 

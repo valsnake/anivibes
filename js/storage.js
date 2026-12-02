@@ -22,6 +22,11 @@ function readLists() {
 
 const lists = readLists();
 
+function filterLibrary(list, view, state = lists) {
+  if (view !== 'saved' && view !== 'watched') return list;
+  return list.filter((anime) => state[view].includes(anime.id));
+}
+
 function saveLists() {
   try {
     localStorage.setItem(storageKey, JSON.stringify(lists));

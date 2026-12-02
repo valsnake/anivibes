@@ -23,7 +23,11 @@ function closeSearch() {
 
 function currentSearchFilters() {
   const panel = document.querySelector('#catalog-filters') || document.querySelector('#selection-form');
-  return panel ? getFilterValues(panel) : readFiltersFromUrl();
+  if (!panel) return readFiltersFromUrl();
+  const filters = getFilterValues(panel);
+  const activeList = document.querySelector('[data-library-view][aria-pressed="true"]');
+  if (activeList) filters.list = activeList.dataset.libraryView;
+  return filters;
 }
 
 function updateSearch() {
@@ -34,7 +38,7 @@ function updateSearch() {
     return;
   }
   const filters = { ...currentSearchFilters(), q: query };
-  const candidates = filterAnime(animeList, { ...filters, q: '' });
+  const candidates = filterLibrary(filterAnime(animeList, { ...filters, q: '' }), filters.list);
   const suggestions = searchSuggestions(candidates, query);
   searchResults.replaceChildren();
   selectedSearchOption = -1;
@@ -117,4 +121,13 @@ for (const panel of document.querySelectorAll('#catalog-filters, #selection-form
   panel.addEventListener('change', closeSearch);
   panel.querySelector('.text-button').addEventListener('click', closeSearch);
 }
+for (const button of document.querySelectorAll('[data-library-view], #reset-catalog-empty')) {
+  button.addEventListener('click', closeSearch);
+}
+window.addEventListener('pageshow', (event) => {
+  if (event.persisted) closeSearch();
+});
+window.addEventListener('storage', (event) => {
+  if (event.key === storageKey || event.key === null) closeSearch();
+});
 searchInput.disabled = false;

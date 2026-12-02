@@ -91,7 +91,7 @@ function renderAnimeDetails() {
 
 document.querySelector('#detail-another').addEventListener('click', () => {
   if (!anime) return;
-  const candidates = filterAnime(animeList, filters)
+  const candidates = filterLibrary(filterAnime(animeList, filters), filters.list)
     .filter((item) => item.id !== anime.id && !lists.watched.includes(item.id));
   if (candidates.length === 0) {
     status.textContent = 'Других непросмотренных вариантов по этим условиям пока нет.';

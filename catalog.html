@@ -37,6 +37,13 @@
   <main id="main-content" class="container inner-page">
     <h1 class="page-title">Каталог аниме</h1>
 
+    <div class="library-tabs" role="group" aria-label="Списки аниме">
+      <button type="button" data-library-view="" aria-pressed="true">Все аниме <span data-library-count="all">131</span></button>
+      <button type="button" data-library-view="saved" aria-pressed="false">Отложенное <span data-library-count="saved">0</span></button>
+      <button type="button" data-library-view="watched" aria-pressed="false">Просмотрено <span data-library-count="watched">0</span></button>
+    </div>
+    <p id="catalog-storage-status" class="selection-status" role="status" hidden></p>
+
     <!-- Сетка фильтров -->
     <section id="catalog-filters" class="filter-panel glass" aria-label="Фильтры каталога">
       <div class="selection-tools">
@@ -44,9 +51,14 @@
       </div>
     </section>
 
-    <p id="catalog-count" class="catalog-count"></p>
+    <p id="catalog-count" class="catalog-count" role="status" aria-live="polite"></p>
+    <p id="catalog-library-status" class="selection-status" role="status" aria-live="polite"></p>
     <section id="catalog-grid" class="catalog-grid" aria-label="Каталог аниме"></section>
-    <p id="catalog-empty" class="catalog-empty glass" hidden>По выбранным условиям ничего не найдено.</p>
+    <section id="catalog-empty" class="catalog-empty glass" aria-labelledby="catalog-empty-title" hidden>
+      <h2 id="catalog-empty-title">Ничего не нашлось</h2>
+      <p id="catalog-empty-text">Попробуйте изменить запрос или убрать некоторые фильтры.</p>
+      <button id="reset-catalog-empty" class="button button--outline" type="button">Сбросить условия</button>
+    </section>
   </main>
 
   <footer class="site-footer container glass">

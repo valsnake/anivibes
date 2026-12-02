@@ -2,7 +2,7 @@ const page = document.currentScript.dataset.page;
 const scriptBase = document.currentScript.src;
 const pageScripts = {
   selection: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'script.js', 'search.js'],
-  catalog: ['search-model.js', 'filters.js', 'navigation.js', 'script.js', 'catalog.js', 'search.js'],
+  catalog: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'script.js', 'catalog.js', 'search.js'],
   anime: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'script.js', 'anime-parts.js', 'anime.js', 'search.js']
 };
 

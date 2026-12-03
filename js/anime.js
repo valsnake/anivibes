@@ -3,6 +3,7 @@ const animeId = params.get('id');
 let anime = animeList.find((item) => item.id === animeId);
 const filters = readFiltersFromUrl();
 const fromCatalog = params.get('from') === 'catalog';
+const fromResults = params.get('from') === 'results';
 const backLink = document.querySelector('#back-link');
 const saveButton = document.querySelector('#detail-save-anime');
 const watchButton = document.querySelector('#detail-watch-anime');
@@ -46,8 +47,9 @@ function updateDetailButtons() {
 function renderAnimeDetails() {
   backLink.href = fromCatalog
     ? createPageUrl('catalog.html', filters)
-    : createPageUrl('index.html', filters, { id: anime ? anime.id : '' });
-  document.querySelector('#back-label').textContent = fromCatalog ? 'К каталогу' : 'К подбору';
+    : createPageUrl('index.html', filters, { id: anime ? anime.id : '', ...(fromResults ? { limit: readSelectionLimit() } : {}) })
+      + (fromResults ? '#selection-results' : '');
+  document.querySelector('#back-label').textContent = fromCatalog ? 'К каталогу' : fromResults ? 'К результатам подбора' : 'К подбору';
   document.querySelector('#anime-details').hidden = !anime;
   document.querySelector('#anime-not-found').hidden = Boolean(anime);
   document.querySelector('#parts-section').hidden = !anime;
@@ -107,7 +109,8 @@ document.querySelector('#detail-another').addEventListener('click', () => {
   shown.add(anime.id);
   history.replaceState(null, '', createPageUrl('anime.html', filters, {
     id: anime.id,
-    from: fromCatalog ? 'catalog' : 'selection'
+    from: fromCatalog ? 'catalog' : fromResults ? 'results' : 'selection',
+    ...(fromResults ? { limit: readSelectionLimit() } : {})
   }));
   renderAnimeDetails();
   status.textContent = storageMessage || 'Новый вариант: ' + anime.title;

@@ -8,6 +8,7 @@
     content="Рандомайзер подбора аниме для тех, кому сложно определиться."/>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/catalog.css">
   <link rel="stylesheet" href="css/home.css">
   <link rel="stylesheet" href="css/footer.css">
   <script src="js/app.js" data-page="selection" defer></script>
@@ -85,6 +86,20 @@
     </section>
     <p id="selection-status" class="selection-status" role="status" aria-live="polite" aria-atomic="true"></p>
     <button id="restart-button" class="button button--outline restart-button" type="button" hidden>Начать заново</button>
+
+    <section id="selection-results" class="selection-results" aria-labelledby="selection-results-title">
+      <div class="selection-results__heading">
+        <h2 id="selection-results-title" tabindex="-1">Подходящие аниме</h2>
+        <p id="selection-shown" class="catalog-count" role="status" aria-live="polite"></p>
+      </div>
+      <div id="selection-grid" class="catalog-grid"></div>
+      <div id="selection-results-empty" class="catalog-empty glass" hidden>
+        <h3>По этим условиям ничего не нашлось</h3>
+        <p>Измените условия или сбросьте их. Просмотренные аниме не участвуют в подборе.</p>
+        <button id="reset-selection-results" class="button button--outline" type="button">Сбросить условия</button>
+      </div>
+      <button id="show-more-selection" class="button button--outline selection-more" type="button" hidden>Показать ещё</button>
+    </section>
     
     <details class="saved-lists glass">
       <summary>Мои списки <span id="library-count">0</span></summary>

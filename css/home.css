@@ -291,3 +291,38 @@
 .restart-button[hidden] {
   display: none;
 }
+
+.selection-results {
+  margin-block: 32px;
+}
+
+.selection-results__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.selection-results__heading .catalog-count {
+  margin: 0;
+}
+
+.selection-results .catalog-card__title {
+  margin: 0;
+  letter-spacing: -0.035em;
+}
+
+#selection-results-empty h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.selection-more {
+  display: flex;
+  margin: 24px auto 0;
+}
+
+.selection-more[hidden] {
+  display: none;
+}

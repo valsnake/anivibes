@@ -31,12 +31,12 @@ function getInitialAnime(matches, filters, initialId, navigationType, previousId
   return getRandomAnime(matches, excluded) || matches[0] || null;
 }
 
-function renderAnime(anime, filters) {
+function renderAnime(anime, filters, limit = 8) {
   const card = document.querySelector('#featured-anime');
   const empty = document.querySelector('#selection-empty');
   card.hidden = anime === null;
   empty.hidden = anime !== null;
-  history.replaceState(null, '', createPageUrl('index.html', filters, { id: anime ? anime.id : '' }));
+  history.replaceState(null, '', createPageUrl('index.html', filters, { id: anime ? anime.id : '', limit }) + window.location.hash);
   if (anime === null) return;
   rememberAnime(anime.id);
 
@@ -54,6 +54,11 @@ const selectionForm = document.querySelector('#selection-form');
 
 if (selectionForm) {
   const initialFilters = readFiltersFromUrl();
+  const selectionSearch = document.querySelector('#site-search');
+  selectionSearch.value = initialFilters.q;
+  const selectionGrid = document.querySelector('#selection-grid');
+  const showMore = document.querySelector('#show-more-selection');
+  let selectionLimit = readSelectionLimit();
   const initialId = new URLSearchParams(window.location.search).get('id');
   const initialMatches = filterAnime(animeList.filter((anime) => !lists.watched.includes(anime.id)), initialFilters);
   const navigationType = performance.getEntriesByType('navigation')[0]?.type;
@@ -104,7 +109,7 @@ if (selectionForm) {
     }
   }
 
-function renderLibrary() {
+  function renderLibrary() {
     renderList('saved');
     renderList('watched');
     document.querySelector('#library-count').textContent = lists.saved.length + lists.watched.length;
@@ -120,7 +125,7 @@ function renderLibrary() {
   let appliedFilters = readFilters();
 
   function readFilters() {
-    return { ...getFilterValues(selectionForm), q: initialFilters.q };
+    return { ...getFilterValues(selectionForm), q: selectionSearch.value.trim() };
   }
 
   function getMatches(filters) {
@@ -129,10 +134,47 @@ function renderLibrary() {
   }
 
   function updateCount() {
-    const matches = getMatches(readFilters());
+    const filters = readFilters();
+    const matches = getMatches(filters);
     count.textContent = 'Подходит: ' + matches.length + ' из ' + animeList.length;
+    selectionGrid.replaceChildren();
+    for (const anime of matches.slice(0, selectionLimit)) {
+      selectionGrid.append(createCatalogCard(anime, { ...filters, limit: selectionLimit }, 'results'));
+    }
+    document.querySelector('#selection-shown').textContent = 'Показано: ' + Math.min(selectionLimit, matches.length) + ' из ' + matches.length;
+    document.querySelector('#selection-results-empty').hidden = matches.length > 0;
+    showMore.hidden = selectionLimit >= matches.length;
+    history.replaceState(null, '', createPageUrl('index.html', filters, { id: currentAnime ? currentAnime.id : '', limit: selectionLimit }) + window.location.hash);
     return matches;
   }
+
+  showMore.addEventListener('click', () => {
+    const previousCount = selectionGrid.children.length;
+    selectionLimit = Math.min(selectionLimit + 8, animeList.length);
+    updateCount();
+    const nextCard = selectionGrid.children[previousCount];
+    if (nextCard) {
+      nextCard.querySelector('.card-details-link').focus({ preventScroll: true });
+      nextCard.scrollIntoView({ block: 'nearest' });
+    }
+  });
+
+  selectionGrid.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-catalog-action]');
+    if (!button) return;
+    const kind = button.dataset.catalogAction;
+    const anime = animeList.find((item) => item.id === button.dataset.animeId);
+    if (kind === 'saved') toggleSaved(anime.id);
+    else toggleWatched(anime.id);
+    renderLibrary();
+    const selected = lists[kind].includes(anime.id);
+    let message = selected ? 'Отмечено как просмотренное' : 'Отметка просмотра снята';
+    if (kind === 'saved') message = selected ? 'Добавлено в отложенное' : 'Убрано из отложенного';
+    status.textContent = message + ': ' + anime.title;
+    const nextButton = [...selectionGrid.querySelectorAll('[data-catalog-action]')]
+      .find((item) => item.dataset.animeId === anime.id && item.dataset.catalogAction === kind);
+    (nextButton || document.querySelector('#selection-results-title')).focus({ preventScroll: true });
+  });
 
   function selectAnime(startOver = false) {
     const filters = readFilters();
@@ -145,7 +187,7 @@ function renderLibrary() {
     if (matches.length === 0) {
       currentAnime = null;
       restartButton.hidden = true;
-      renderAnime(currentAnime, appliedFilters);
+      renderAnime(currentAnime, appliedFilters, selectionLimit);
       updateCardButtons();
       status.textContent = 'По выбранным условиям ничего не найдено.';
       return;
@@ -162,7 +204,7 @@ function renderLibrary() {
     currentAnime = nextAnime;
     shown.add(currentAnime.id);
     restartButton.hidden = true;
-    renderAnime(currentAnime, appliedFilters);
+    renderAnime(currentAnime, appliedFilters, selectionLimit);
     updateCardButtons();
     status.textContent = matches.length === 1
       ? 'По этим условиям найден один вариант.'
@@ -184,8 +226,9 @@ function renderLibrary() {
       : (currentIndex + direction + matches.length) % matches.length;
     currentAnime = matches[nextIndex];
     shown.add(currentAnime.id);
-    renderAnime(currentAnime, appliedFilters);
+    renderAnime(currentAnime, appliedFilters, selectionLimit);
     updateCardButtons();
+    updateCount();
     status.textContent = 'Подобрано: ' + currentAnime.title;
   }
 
@@ -193,6 +236,13 @@ function renderLibrary() {
   nextButton.addEventListener('click', () => switchAnime(1));
 
   selectionForm.addEventListener('change', () => {
+    selectionLimit = 8;
+    updateCount();
+    status.textContent = 'Условия изменены. Нажмите «Подобрать аниме», чтобы обновить карточку.';
+  });
+
+  selectionSearch.addEventListener('input', () => {
+    selectionLimit = 8;
     updateCount();
     status.textContent = 'Условия изменены. Нажмите «Подобрать аниме», чтобы обновить карточку.';
   });
@@ -219,6 +269,7 @@ function renderLibrary() {
   });
 
   function resetFilters() {
+    selectionLimit = 8;
     resetFilterValues(selectionForm);
     initialFilters.q = '';
     document.querySelector('#site-search').value = '';
@@ -227,7 +278,22 @@ function renderLibrary() {
 
   selectionForm.querySelector('.text-button').addEventListener('click', resetFilters);
   document.querySelector('#reset-empty').addEventListener('click', resetFilters);
-  renderAnime(currentAnime, appliedFilters);
+  document.querySelector('#reset-selection-results').addEventListener('click', resetFilters);
+
+  function refreshSelectionLists() {
+    const latest = readLists();
+    lists.saved = latest.saved;
+    lists.watched = latest.watched;
+    renderLibrary();
+  }
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) refreshSelectionLists();
+  });
+  window.addEventListener('storage', (event) => {
+    if (event.key === storageKey || event.key === null) refreshSelectionLists();
+  });
+
+  renderAnime(currentAnime, appliedFilters, selectionLimit);
   renderLibrary();
 }
 

@@ -22,6 +22,11 @@ function createPageUrl(page, filters, extra = {}) {
   return page + (query ? '?' + query : '');
 }
 
+function readSelectionLimit() {
+  const value = Number(new URLSearchParams(window.location.search).get('limit'));
+  return Number.isInteger(value) && value >= 8 ? Math.min(value, animeList.length) : 8;
+}
+
 function restoreFilterValues(panel, filters) {
   for (const key of filterKeys) {
     panel.querySelector('[name="' + key + '"]').value = filters[key];

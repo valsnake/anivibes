@@ -47,6 +47,7 @@ function renderAnime(anime, filters) {
   document.querySelector('#anime-description').textContent = anime.shortDescription || anime.description;
   document.querySelector('#featured-meta').textContent = anime.type + ' · ' + anime.year + ' · ' + anime.genre;
   document.querySelector('#anime-details-link').href = createPageUrl('anime.html', filters, { id: anime.id, from: 'selection' });
+  document.querySelector('#anime-details-link').setAttribute('aria-label', 'Подробнее об аниме «' + anime.title + '»');
 }
 
 const selectionForm = document.querySelector('#selection-form');

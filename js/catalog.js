@@ -22,7 +22,7 @@ function createCatalogActions(anime) {
 
 function createCatalogCard(anime, filters) {
   const card = document.createElement('article');
-  card.className = 'catalog-card glass';
+  card.className = 'catalog-card glass clickable-card';
 
   const poster = document.createElement('img');
   poster.className = 'catalog-card__poster';
@@ -44,7 +44,7 @@ function createCatalogCard(anime, filters) {
   description.textContent = anime.shortDescription || anime.description;
 
   const detailsLink = document.createElement('a');
-  detailsLink.className = 'catalog-card__details button button--outline';
+  detailsLink.className = 'catalog-card__details button button--outline card-details-link';
   detailsLink.href = createPageUrl('anime.html', filters, { id: anime.id, from: 'catalog' });
   detailsLink.textContent = 'Подробнее';
   detailsLink.setAttribute('aria-label', 'Подробнее об аниме «' + anime.title + '»');

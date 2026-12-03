@@ -57,6 +57,33 @@ img {
   outline: 3px solid var(--accent); outline-offset: 5px; 
 }
 
+.clickable-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.card-details-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: var(--radius);
+}
+
+.clickable-card button {
+  position: relative;
+  z-index: 2;
+}
+
+.clickable-card .card-details-link:focus-visible {
+  outline: none;
+}
+
+.card-details-link:focus-visible::after {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+}
+
 .container {
   width: calc(100% - 72px);
   max-width: 1280px;

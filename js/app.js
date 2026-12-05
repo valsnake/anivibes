@@ -1,9 +1,9 @@
 const page = document.currentScript.dataset.page;
 const scriptBase = document.currentScript.src;
 const pageScripts = {
-  selection: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'anime-card.js', 'script.js', 'search.js'],
-  catalog: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'anime-card.js', 'script.js', 'catalog.js', 'search.js'],
-  anime: ['search-model.js', 'filters.js', 'navigation.js', 'storage.js', 'script.js', 'anime-parts.js', 'anime.js', 'search.js']
+  selection: ['search-model.js', 'anime-model.js', 'filters.js', 'navigation.js', 'storage.js', 'anime-card.js', 'script.js', 'search.js'],
+  catalog: ['search-model.js', 'anime-model.js', 'filters.js', 'navigation.js', 'storage.js', 'anime-card.js', 'script.js', 'catalog.js', 'search.js'],
+  anime: ['search-model.js', 'anime-model.js', 'filters.js', 'navigation.js', 'storage.js', 'script.js', 'anime-parts.js', 'anime.js', 'search.js']
 };
 
 function loadScript(name) {
@@ -61,6 +61,8 @@ async function startApp() {
     status.remove();
     if (page === 'selection' && window.location.hash === '#selection-results') {
       document.querySelector('#selection-results').scrollIntoView();
+    } else if (page === 'catalog' && window.location.hash === '#catalog-grid') {
+      document.querySelector('#catalog-grid').scrollIntoView();
     }
   } catch (error) {
     console.error('Catalog loading failed:', error);

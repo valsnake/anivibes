@@ -10,6 +10,8 @@ function readFiltersFromUrl() {
   filters.q = params.get('q') || '';
   const view = params.get('list');
   filters.list = view === 'saved' || view === 'watched' ? view : '';
+  const sort = params.get('sort') || '';
+  filters.sort = Object.hasOwn(sortOptions, sort) ? sort : '';
   return filters;
 }
 

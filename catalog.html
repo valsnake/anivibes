@@ -35,7 +35,14 @@
   </header>
 
   <main id="main-content" class="container inner-page">
-    <h1 class="page-title">Каталог аниме</h1>
+    <div class="catalog-heading">
+      <h1 class="page-title">Каталог аниме</h1>
+      <label class="filter catalog-sort">
+        <span>Сортировка</span>
+        <select name="sort" aria-label="Сортировка каталога" aria-describedby="catalog-sort-note"></select>
+      </label>
+    </div>
+    <p id="catalog-sort-note" class="catalog-sort-note" hidden>По времени вышедших выпусков. Неполные данные — в конце списка.</p>
 
     <div class="library-tabs" role="group" aria-label="Списки аниме">
       <button type="button" data-library-view="" aria-pressed="true">Все аниме <span data-library-count="all">131</span></button>
@@ -59,6 +66,10 @@
       <p id="catalog-empty-text">Попробуйте изменить запрос или убрать некоторые фильтры.</p>
       <button id="reset-catalog-empty" class="button button--outline" type="button">Сбросить условия</button>
     </section>
+    <div id="catalog-pagination" class="catalog-pagination">
+      <p id="shown-count" class="catalog-shown" role="status" aria-live="polite"></p>
+      <button id="load-more" class="button button--outline" type="button" hidden>Показать ещё</button>
+    </div>
   </main>
 
   <footer class="site-footer container glass">

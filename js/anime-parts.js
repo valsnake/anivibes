@@ -18,24 +18,6 @@ function readPartChecks() {
 
 const watchedParts = readPartChecks();
 
-function runtimeSummary(anime) {
-  let minutes = 0;
-  let partial = false;
-  for (const part of anime.parts) {
-    if (part.status !== 'released' && part.status !== 'ongoing') continue;
-    const count = part.status === 'ongoing' ? part.episodesAired
-      : part.episodes || part.episodesAired || (part.type === 'movie' ? 1 : 0);
-    if (!count) {
-      partial = true;
-      continue;
-    }
-    if (part.totalMinutes != null && part.status === 'released') minutes += part.totalMinutes;
-    else if (part.minutes > 0) minutes += part.minutes * count;
-    else partial = true;
-  }
-  return { minutes, partial };
-}
-
 function partElement(tag, className = '', text = '') {
   const element = document.createElement(tag);
   element.className = className;

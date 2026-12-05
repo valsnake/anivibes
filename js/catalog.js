@@ -1,13 +1,16 @@
-function renderCatalog(list, filters, total) {
+function renderCatalog(list, filters, total, limit) {
   const grid = document.querySelector('#catalog-grid');
   grid.replaceChildren();
 
-  for (const anime of list) {
-    grid.append(createCatalogCard(anime, filters));
+  for (const anime of list.slice(0, limit)) {
+    grid.append(createCatalogCard(anime, { ...filters, limit }));
   }
 
   document.querySelector('#catalog-count').textContent = 'Найдено: ' + list.length + ' из ' + total;
   document.querySelector('#catalog-empty').hidden = list.length > 0;
+  document.querySelector('#shown-count').textContent = 'Показано: ' + Math.min(limit, list.length) + ' из ' + list.length;
+  document.querySelector('#catalog-pagination').hidden = list.length === 0;
+  document.querySelector('#load-more').hidden = limit >= list.length;
 }
 
 function updateCatalogLibrary() {
@@ -24,7 +27,17 @@ const catalogFilters = document.querySelector('#catalog-filters');
 
 if (catalogFilters) {
   const catalogSearch = document.querySelector('#site-search');
+  const catalogSort = document.querySelector('[name="sort"]');
+  const loadMore = document.querySelector('#load-more');
   let catalogView = readFiltersFromUrl().list;
+  let catalogLimit = readSelectionLimit();
+  for (const [value, label] of Object.entries(sortOptions)) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = label;
+    catalogSort.append(option);
+  }
+  catalogSort.value = readFiltersFromUrl().sort;
   catalogSearch.value = readFiltersFromUrl().q;
   createFilterFields(
     catalogFilters,
@@ -34,14 +47,16 @@ if (catalogFilters) {
   restoreFilterValues(catalogFilters, readFiltersFromUrl());
 
   function readCatalogFilters() {
-    return { ...getFilterValues(catalogFilters), q: catalogSearch.value.trim(), list: catalogView };
+    return { ...getFilterValues(catalogFilters), q: catalogSearch.value.trim(), list: catalogView, sort: catalogSort.value };
   }
 
-  function updateCatalog() {
+  function updateCatalog(resetLimit = false) {
+    if (resetLimit) catalogLimit = 8;
     const filters = readCatalogFilters();
     const library = filterLibrary(animeList, catalogView);
-    const matches = filterAnime(library, filters);
-    renderCatalog(matches, filters, library.length);
+    const matches = sortAnime(filterAnime(library, filters), filters.sort);
+    renderCatalog(matches, filters, library.length, catalogLimit);
+    document.querySelector('#catalog-sort-note').hidden = !filters.sort.startsWith('duration-');
     for (const button of document.querySelectorAll('[data-library-view]')) {
       button.setAttribute('aria-pressed', String(button.dataset.libraryView === catalogView));
     }
@@ -56,17 +71,30 @@ if (catalogFilters) {
       : 'Попробуйте изменить запрос или убрать некоторые фильтры.';
     document.querySelector('#reset-catalog-empty').textContent = emptyLibrary ? 'Показать весь каталог' : 'Сбросить условия';
     updateCatalogLibrary();
-    history.replaceState(null, '', createPageUrl('catalog.html', filters));
+    history.replaceState(null, '', createPageUrl('catalog.html', filters, { limit: catalogLimit }) + window.location.hash);
   }
 
-  catalogFilters.addEventListener('change', updateCatalog);
-  catalogSearch.addEventListener('input', updateCatalog);
+  catalogFilters.addEventListener('change', () => updateCatalog(true));
+  catalogSearch.addEventListener('input', () => updateCatalog(true));
+  catalogSort.addEventListener('change', () => updateCatalog(true));
+
+  loadMore.addEventListener('click', () => {
+    const previousCount = grid.children.length;
+    catalogLimit = Math.min(catalogLimit + 8, animeList.length);
+    updateCatalog();
+    const nextCard = grid.children[previousCount];
+    if (nextCard) {
+      nextCard.querySelector('.card-details-link').focus({ preventScroll: true });
+      nextCard.scrollIntoView({ block: 'nearest' });
+    }
+  });
 
   function resetCatalog(clearList = false) {
     resetFilterValues(catalogFilters);
     catalogSearch.value = '';
+    catalogSort.value = '';
     if (clearList) catalogView = '';
-    updateCatalog();
+    updateCatalog(true);
   }
 
   document.querySelector('#reset-catalog').addEventListener('click', () => resetCatalog());
@@ -77,7 +105,7 @@ if (catalogFilters) {
     button.addEventListener('click', () => {
       catalogView = button.dataset.libraryView;
       document.querySelector('#catalog-library-status').textContent = '';
-      updateCatalog();
+      updateCatalog(true);
     });
   }
   const grid = document.querySelector('#catalog-grid');

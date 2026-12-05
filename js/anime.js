@@ -46,7 +46,7 @@ function updateDetailButtons() {
 
 function renderAnimeDetails() {
   backLink.href = fromCatalog
-    ? createPageUrl('catalog.html', filters)
+    ? createPageUrl('catalog.html', filters, { limit: readSelectionLimit() }) + '#catalog-grid'
     : createPageUrl('index.html', filters, { id: anime ? anime.id : '', ...(fromResults ? { limit: readSelectionLimit() } : {}) })
       + (fromResults ? '#selection-results' : '');
   document.querySelector('#back-label').textContent = fromCatalog ? 'К каталогу' : fromResults ? 'К результатам подбора' : 'К подбору';
@@ -110,7 +110,7 @@ document.querySelector('#detail-another').addEventListener('click', () => {
   history.replaceState(null, '', createPageUrl('anime.html', filters, {
     id: anime.id,
     from: fromCatalog ? 'catalog' : fromResults ? 'results' : 'selection',
-    ...(fromResults ? { limit: readSelectionLimit() } : {})
+    ...((fromCatalog || fromResults) ? { limit: readSelectionLimit() } : {})
   }));
   renderAnimeDetails();
   status.textContent = storageMessage || 'Новый вариант: ' + anime.title;

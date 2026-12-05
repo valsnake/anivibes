@@ -27,6 +27,11 @@ function currentSearchFilters() {
   const filters = getFilterValues(panel);
   const activeList = document.querySelector('[data-library-view][aria-pressed="true"]');
   if (activeList) filters.list = activeList.dataset.libraryView;
+  const sort = document.querySelector('[name="sort"]');
+  if (sort) {
+    filters.sort = sort.value;
+    filters.limit = readSelectionLimit();
+  }
   return filters;
 }
 
@@ -124,6 +129,7 @@ for (const panel of document.querySelectorAll('#catalog-filters, #selection-form
 for (const button of document.querySelectorAll('[data-library-view], #reset-catalog-empty')) {
   button.addEventListener('click', closeSearch);
 }
+document.querySelector('[name="sort"]')?.addEventListener('change', closeSearch);
 window.addEventListener('pageshow', (event) => {
   if (event.persisted) closeSearch();
 });
